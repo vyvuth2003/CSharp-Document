@@ -1,0 +1,30 @@
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.AssemblyInfoInputs.cache
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.AssemblyInfo.cs
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.csproj.CoreCompileInputs.cache
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.sourcelink.json
+D:\SX-25\C# Lesson\Source code\Day_2\bin\Debug\net10.0\Day_2.exe
+D:\SX-25\C# Lesson\Source code\Day_2\bin\Debug\net10.0\Day_2.deps.json
+D:\SX-25\C# Lesson\Source code\Day_2\bin\Debug\net10.0\Day_2.runtimeconfig.json
+D:\SX-25\C# Lesson\Source code\Day_2\bin\Debug\net10.0\Day_2.dll
+D:\SX-25\C# Lesson\Source code\Day_2\bin\Debug\net10.0\Day_2.pdb
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.dll
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\refint\Day_2.dll
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.pdb
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\Day_2.genruntimeconfig.cache
+D:\SX-25\C# Lesson\Source code\Day_2\obj\Debug\net10.0\ref\Day_2.dll
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.AssemblyInfoInputs.cache
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.AssemblyInfo.cs
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.csproj.CoreCompileInputs.cache
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.sourcelink.json
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.dll
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\refint\Day_2.dll
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.pdb
+D:\SX-25\C# Lesson\Source\Day_2\bin\Debug\net10.0\Day_2.exe
+D:\SX-25\C# Lesson\Source\Day_2\bin\Debug\net10.0\Day_2.deps.json
+D:\SX-25\C# Lesson\Source\Day_2\bin\Debug\net10.0\Day_2.runtimeconfig.json
+D:\SX-25\C# Lesson\Source\Day_2\bin\Debug\net10.0\Day_2.dll
+D:\SX-25\C# Lesson\Source\Day_2\bin\Debug\net10.0\Day_2.pdb
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\Day_2.genruntimeconfig.cache
+D:\SX-25\C# Lesson\Source\Day_2\obj\Debug\net10.0\ref\Day_2.dll
